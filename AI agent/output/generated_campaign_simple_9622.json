@@ -1,0 +1,89 @@
+{
+  "campaign_type": "Simple",
+  "goal": "Book sales meetings for customized CRM software for real estate agencies",
+  "target_audience": "Real estate agency owners, brokers, and sales directors",
+  "industry": "Real Estate & PropTech",
+  "offer": "Free 14-day trial and a custom sales pipeline setup session",
+  "tone": "Friendly & Social",
+  "notes": "Focus step 1 on showing interest in their active listings. Keep wait times between steps to 3 days.\n",
+  "analysis_report": "### CAMPAIGN PERFORMANCE ANALYSIS REPORT\n\n**To:** Generator Agent  \n**From:** Campaign Performance Analyzer Agent  \n**Objective:** Book sales meetings with Real Estate Agency Owners, Brokers, and Sales Directors for a customized CRM software (offering a free 14-day trial + custom sales pipeline setup session).  \n**Tone Profile:** Friendly & Social\n\n---\n\n### 1. SUCCESS PATTERNS\n\nBased on historical campaign performance, the highest-performing campaigns (Campaign 1: **100% reply rate** / Campaign 2: **54.5% reply rate**) leveraged social-first, highly conversational, and utility-driven approaches.\n\n*   **The \"Industry Mess\" Hook:** Acknowledging shared, chaotic industry realities (similar to the highly successful *“Covid mess”* campaign). For real estate, this translates to addressing the \"messy\" lead follow-up process, fragmented agent pipelines, or high agent turnover.\n*   **The \"Frictionless Utility\" Angle:** Rather than pitching the software's features, pitch an immediate, specific utility (similar to the *“AI note taker”* campaign). Frame the CRM as an automated assistant that keeps agents accountable without extra admin work.\n*   **The \"Permission-Based\" CTA Style:** High-performing campaigns avoid aggressive booking links. Instead, they use low-friction, casual open-ended reply requests that ask for permission to share value (e.g., *\"Open to checking out a quick mock-up of how we'd map this for {company_name}?\"*).\n\n---\n\n### 2. REASONING\n\nWhy do these patterns work specifically for **Real Estate Agency Owners & Brokers**?\n\n1.  **Mobile-First & Time-Poor:** Brokers spend their days in the field, on calls, and showing properties. They read emails on their phones. Short, punchy, conversational copy outperforms dense product feature lists.\n2.  **Relationship-Driven Industry:** Real estate is inherently social. A cold, corporate pitch feels sterile and gets ignored. A \"Friendly & Social\" tone matches how agents and brokers natively communicate with clients and peers.\n3.  **The Pain of CRM Adoption:** Every broker knows the pain of buying a CRM that their agents refuse to use because it’s too complicated. By offering a **\"custom sales pipeline setup session\"** as a friendly service rather than a software pitch, you directly solve their biggest friction point (setup and adoption).\n\n---\n\n### 3. WRITING GUIDELINES FOR THE GENERATOR AGENT\n\nPlease apply these strict parameters when generating the outreach sequence:\n\n#### A. Length & Formatting\n*   **Max Body Length:** Keep it under **100 words** (ideally 3–5 short sentences).\n*   **Structure:** One-sentence friendly opener -> One-sentence hook (highlighting a messy pipeline problem) -> One-sentence solution (the free custom pipeline setup) -> Low-friction CTA.\n*   **Paragraphs:** Double-space between every single sentence to ensure high mobile readability.\n\n#### B. Subject Line Style\n*   Must be conversational, short (under 4 words), and entirely lowercase to look like an internal email or a message from a colleague.\n*   *Recommended formats:*\n    *   `quick question re: {company_name}`\n    *   `broker pipeline mess`\n    *   `real estate pipelines`\n    *   `random question, {first_name}`\n\n#### C. CTA Strategy (The \"Soft-Sell\" Close)\n*   **Do not** send a calendar link in the first email.\n*   **Do not** lead with \"Let's hop on a 15-minute call.\"\n*   **Do** offer the custom setup session as a collaborative gift.\n    *   *Example CTA:* \"We’re actually building out custom visual pipelines for local agencies in {city} this week. Mind if I send over a quick screenshot of what yours would look like?\"\n    *   *Example CTA:* \"Would you be open to letting us map out your current sales pipeline for free? No strings attached, just a clean setup you can keep.\"\n\n#### D. Specific Merge Tags to Use\nTo maximize relevance, you must weave these dynamic variables naturally into the copy:\n*   `{first_name}`: Used in the greeting or naturally within the first sentence.\n*   `{company_name}`: To prove the email is customized to their specific agency.\n*   `{city}`: To reference their local market (e.g., *\"the {city} market has been wild lately\"*), establishing local authority.\n*   `{agent_count}` *(if available)*: To reference their scale (e.g., *\"managing {agent_count} agents\"*).\n\n#### E. Sample Tone/Vibe Reference\n> *\"Hey {first_name} - saw what your team is doing over at {company_name} in {city} and wanted to say congrats on the recent listings. Quick question—how are your agents keeping track of past client follow-ups right now? Most brokers we chat with say their CRM is a total mess that no one actually uses. We're setting up custom pipeline visualizers for {city} agencies this week (completely free). Open to letting us map one out for your team to look at?\"*",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_type": "SEND_CONNECTION_REQUEST",
+      "wait_time_string": "0d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": null,
+        "body": "Hi {first_name}, noticed your profile in the Real estate agency owners, brokers, and sales directors space. I thought it would make sense to connect here. Let's connect!",
+        "cta_type": "Connection Request",
+        "comment_tone": null
+      }
+    },
+    {
+      "step_number": 2,
+      "step_type": "ENRICH_PROFILE",
+      "wait_time_string": "3d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": null
+    },
+    {
+      "step_number": 3,
+      "step_type": "SEND_MESSAGE",
+      "wait_time_string": "3d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": "Quick question",
+        "body": "Thanks for connecting {first_name}! I'm curious if your team is currently focused on ways to achieve Book sales meetings for customized CRM software for real estate agencies. We are helping companies with our offer: Free 14-day trial and a custom sales pipeline setup session. Open to sharing ideas? [CALENDAR_LINK]",
+        "cta_type": "Calendar Link",
+        "comment_tone": null
+      }
+    },
+    {
+      "step_number": 4,
+      "step_type": "SEND_EMAIL",
+      "wait_time_string": "3d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": "Achieving Book sales meetings for customized CRM software for real estate agencies for {company_name}",
+        "body": "Hi {first_name},\n\nI wanted to reach out regarding our Free 14-day trial and a custom sales pipeline setup session designed to help Real estate agency owners, brokers, and sales directors teams achieve Book sales meetings for customized CRM software for real estate agencies.\n\nSpecifically, we assist teams in:\n- Reducing manual tasks\n- Increasing response rates\n\nWould it make sense to connect for a quick 10-minute call next Tuesday? You can check my availability here: [CALENDAR_LINK]\n\nBest,\nSales Team",
+        "cta_type": "Calendar Link",
+        "comment_tone": null
+      }
+    },
+    {
+      "step_number": 5,
+      "step_type": "SEND_MESSAGE",
+      "wait_time_string": "3d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": "Following up",
+        "body": "Hey {first_name}, just following up on my previous message. We have noticed that many Real estate agency owners, brokers, and sales directors leaders struggle with pipeline visibility, and our Free 14-day trial and a custom sales pipeline setup session helps resolve this directly. Would you be open to a quick 10-minute chat?",
+        "cta_type": "Open-ended Question / Reply Request",
+        "comment_tone": null
+      }
+    }
+  ],
+  "retrieved_examples": [
+    {
+      "name": "Covid mess LI post",
+      "reply_rate": 100.0,
+      "success_score": 73.34
+    },
+    {
+      "name": "LI post campaign. AI note taker",
+      "reply_rate": 54.5,
+      "success_score": 40.89
+    },
+    {
+      "name": "Healthcare \\- CHRO, CPO, Director, CEO, and CFO HR New to Role (v2)",
+      "reply_rate": 18.9,
+      "success_score": 16.79
+    }
+  ]
+}

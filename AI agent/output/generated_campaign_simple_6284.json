@@ -1,0 +1,78 @@
+{
+  "campaign_type": "Simple",
+  "goal": "Book demo meetings for dynamic logistics tracking software",
+  "target_audience": "Operations Directors, Fleet Managers",
+  "industry": "Transportation & Logistics",
+  "offer": "Free fleet assessment and 30-day trial",
+  "tone": "Professional, Value-driven",
+  "notes": "Highlight time savings in routing",
+  "analysis_report": "\n        FALLBACK OUTBOUND WRITING GUIDELINES (Tone: Professional, Value-driven)\n        - Keep subject lines short and relevant (3-5 words, e.g. \"Quick question regarding {{company_name}}\").\n        - Step 1 (Connection request) must be under 200 characters. Keep it low friction, no sales pitch.\n        - Step 2/3 (First message) should introduce the problem and the value proposition (max 150 words). Use bullet points for readability.\n        - Focus CTAs on open-ended questions like \"Open to a brief conversation next week?\" or include \"[CALENDAR_LINK]\".\n        - Keep tone Professional, Value-driven and conversational. Avoid transactional language.\n        ",
+  "steps": [
+    {
+      "step_number": 1,
+      "step_type": "SEND_CONNECTION_REQUEST",
+      "wait_time_string": "0d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": null,
+        "body": "Hi {first_name}, noticed your profile in the Operations Directors, Fleet Managers space. I thought it would make sense to connect here. Let's connect!",
+        "cta_type": "Connection Request",
+        "comment_tone": null
+      }
+    },
+    {
+      "step_number": 2,
+      "step_type": "PERFORM_ACTION",
+      "wait_time_string": "0d 1h wait",
+      "action_details": [
+        "View profile page"
+      ],
+      "condition_logic": null,
+      "content": null
+    },
+    {
+      "step_number": 3,
+      "step_type": "SEND_MESSAGE",
+      "wait_time_string": "2d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": "Quick question",
+        "body": "Thanks for connecting {first_name}! I'm curious if your team is currently focused on ways to achieve Book demo meetings for dynamic logistics tracking software. We are helping companies with our offer: Free fleet assessment and 30-day trial. Open to sharing ideas? [CALENDAR_LINK]",
+        "cta_type": "Calendar Link",
+        "comment_tone": null
+      }
+    },
+    {
+      "step_number": 4,
+      "step_type": "SEND_MESSAGE",
+      "wait_time_string": "4d wait",
+      "action_details": [],
+      "condition_logic": null,
+      "content": {
+        "subject": "Following up",
+        "body": "Hey {first_name}, just following up on my previous message. We have noticed that many Operations Directors, Fleet Managers leaders struggle with pipeline visibility, and our Free fleet assessment and 30-day trial helps resolve this directly. Would you be open to a quick 10-minute chat?",
+        "cta_type": "Open-ended Question / Reply Request",
+        "comment_tone": null
+      }
+    }
+  ],
+  "retrieved_examples": [
+    {
+      "name": "Brian's LI Email only campaign 010926",
+      "reply_rate": 8.0,
+      "success_score": 24.64
+    },
+    {
+      "name": "Manufacture IN CFO/CEO",
+      "reply_rate": 24.3,
+      "success_score": 21.33
+    },
+    {
+      "name": "Food Safety",
+      "reply_rate": 27.1,
+      "success_score": 19.65
+    }
+  ]
+}
