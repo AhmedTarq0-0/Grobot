@@ -1,4 +1,4 @@
-# 🚀 Grobot AI Campaign Studio
+# 🚀  AI Campaign Studio
 
 [![Python](https://shields.io)](https://python.org)
 [![FastAPI](https://shields.io)](https://tiangolo.com)
